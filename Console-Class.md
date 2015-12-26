@@ -1,4 +1,4 @@
-# Constructor
+## Constructor
 
 The `Console` class creates a console interface inside a provided HTML element.
 
@@ -24,7 +24,7 @@ var options = {
 var console = new cmdr.Console(containerElement, options);
 ```
 
-# Options
+## Options
 
 The `Console` class has the following options.
 
@@ -37,7 +37,7 @@ The `Console` class has the following options.
 |defaultPromptPrefix|The default prompt prefix text.|'>'|
 |template|The console HTML template. If you choose to modify the template, ensure that you have accounted for the proper elements and CSS classes such that the code can still find the proper element.|*see source code*|
 
-# Properties
+## Properties
 
 The `Console` class has the following properties.
 
@@ -50,7 +50,7 @@ The `Console` class has the following properties.
 |historyProvider|Gets or sets the history provider.|
 |autoCompleteProvider|Gets or sets the autocomplete provider.|
 
-# Methods
+## Methods
 
 The `Console` class has the following methods.
 
