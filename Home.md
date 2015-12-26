@@ -1,1 +1,1 @@
-Welcome to the cmdrjs wiki!
+[Documentation](https://github.com/cmdrjs/cmdrjs/wiki/Documentation)
