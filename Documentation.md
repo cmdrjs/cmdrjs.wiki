@@ -1,5 +1,5 @@
 # Classes
-* [Console](https://github.com/cmdrjs/cmdrjs/wiki/Console-Class)
-* [OverlayConsole](https://github.com/cmdrjs/cmdrjs/wiki/OverlayConsole-Class)
+* [Shell](https://github.com/cmdrjs/cmdrjs/wiki/Shell-Class)
+* [OverlayShell](https://github.com/cmdrjs/cmdrjs/wiki/OverlayShell-Class)
 * HistoryProvider
 * AutocompleteProvider
