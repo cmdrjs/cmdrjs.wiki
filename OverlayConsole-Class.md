@@ -1,4 +1,4 @@
-# Constructor
+### Constructor
 
 The `OverlayConsole` class creates a console interface that is global to the page, overlays the entire page and can be opened and closed.
 
@@ -22,7 +22,7 @@ var options = {
 var console = new cmdr.OverlayConsole(options);
 ```
 
-# Options
+### Options
 
 The `OverlayConsole` class has all of the options of the `Console` class as well as the following options.
 
@@ -32,7 +32,7 @@ The `OverlayConsole` class has all of the options of the `Console` class as well
 |openKey|The key code to open the console overlay.|192 (~)|
 |closeKey|The key code to close the console overlay.|27 (Esc)|
 
-# Properties
+### Properties
 
 The `OverlayConsole` class has all of the properties of the `Console` class as well as the following properties.
 
@@ -40,7 +40,7 @@ The `OverlayConsole` class has all of the properties of the `Console` class as w
 |---|---|
 |isOpen|Gets a value indicating whether the overlay console is open.|
 
-# Methods
+### Methods
 
 The `OverlayConsole` class has all of the methods of the `Console` class as well as the following methods.
 
