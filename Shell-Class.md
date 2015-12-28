@@ -32,9 +32,7 @@ The `Shell` class has the following options.
 |---|---|---|
 |autoInit|Specifies whether to initialize the shell at construction.|true|
 |echo|Specifies whether to capture executed commands in the shell output.|true|
-|predefinedCommands|Specifies whether to initialize the shell with basic predefined commands (e.g. `help`, `cls`, `echo`).|true|
-|abbreviatedCommands|Specifies whether to allow for abbreviated command names.|true|
-|defaultPromptPrefix|The default prompt prefix text.|'>'|
+|promptPrefix|The default prompt prefix text.|'>'|
 |template|The shell HTML template. If you choose to modify the template, ensure that you have accounted for the proper elements and CSS classes such that the code can still find the proper element.|*see source code*|
 
 ### Properties
@@ -47,8 +45,10 @@ The `Shell` class has the following properties.
 |options|Gets the shell options.|
 |definitions|Gets the map of command definitions for the shell.|
 |promptPrefix|Gets or sets the prompt prefix text.|
+|echo|Gets or sets a value specifying whether to capture executed commands in the shell output.|
 |historyProvider|Gets or sets the history provider.|
 |autoCompleteProvider|Gets or sets the autocomplete provider.|
+|definitionProvider|Gets or sets the definition provider.|
 
 ### Methods
 
@@ -68,5 +68,3 @@ The `Shell` class has the following methods.
 |focus|Places user focus in the prompt.||
 |blur|Removes user focus from the prompt.||
 |execute|Executes a command.|*command*: The string command to execute.|
-|define|Defines commands.|*name(s)*: The string name or array of string names of the command.<br>*callback*: The function that is called when the command is executed and is passed the command arguments.<br>*options*: Optional. Command options.|
-|predefine|Predefines a set of basic commands.| |
