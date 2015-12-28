@@ -3,3 +3,5 @@
 * [OverlayShell](https://github.com/cmdrjs/cmdrjs/wiki/OverlayShell-Class)
 * HistoryProvider
 * AutocompleteProvider
+* DefinitionProvider
+* Definition
