@@ -4,8 +4,6 @@ The `OverlayShell` class creates a shell interface that is global to the page, o
 
 The `OverlayShell` class extends the `Shell` class and therefore inherits the members and options documented [here](https://github.com/cmdrjs/cmdrjs/wiki/Shell-Class).
 
-NOTE: The `OverlayShell` is a singleton (sort of). Upon construction, if another intance exists, that instance is disposed before the new instance is initialized.
-
 #### Parameters
 _options_ (optional)<br>
 &nbsp;&nbsp;Type: object<br>
