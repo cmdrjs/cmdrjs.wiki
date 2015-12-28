@@ -43,7 +43,6 @@ The `Shell` class has the following properties.
 |---|---|
 |isInitialized|Gets a value indicating whether the shell is initialized.|
 |options|Gets the shell options.|
-|definitions|Gets the map of command definitions for the shell.|
 |promptPrefix|Gets or sets the prompt prefix text.|
 |echo|Gets or sets a value specifying whether to capture executed commands in the shell output.|
 |historyProvider|Gets or sets the history provider.|
