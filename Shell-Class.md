@@ -30,10 +30,12 @@ The `Shell` class has the following options.
 
 |Option|Description|Default|
 |---|---|---|
-|autoInit|Specifies whether to initialize the shell at construction.|true|
 |echo|Specifies whether to capture executed commands in the shell output.|true|
 |promptPrefix|The default prompt prefix text.|'>'|
 |template|The shell HTML template. If you choose to modify the template, ensure that you have accounted for the proper elements and CSS classes such that the code can still find the proper element.|*see source code*|
+|historyProvider|The history provider.|
+|autoCompleteProvider|The autocomplete provider.|
+|definitionProvider|The definition provider.|
 
 ### Properties
 
