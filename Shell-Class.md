@@ -68,7 +68,7 @@ The `Shell` class has the following methods.
 |write|Writes a value to the shell output.|*value*: The string value to write.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
 |writeLine|Writes a value to the shell output and starts a new line.|*value*: The string value to write.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
 |writePad|Writes a value to the shell output with padding.|*value*: The string value to write.<br>*length*: The number of times to apply the padding string. Negative values will pad from the left.<br>*char*: The character to use as padding.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
-|writeTable|Writes out a table provided an array.|*data*: An array of items to display in the table.<br>*columns*: An array of columns defined as strings in the following format: "key|padding length (* for no padding).|header" (e.g. "name|10|Name")<br>*showHeaders*: A value specifying whether to show column headers.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
+|writeTable|Writes out a table provided an array.|*data*: An array of items to display in the table.<br>*columns*: An array of columns defined as strings in the following format: "key\|padding length (* for no padding).\|header" (e.g. "name|10|Name")<br>*showHeaders*: A value specifying whether to show column headers.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
 |clear|Clears the shell output.||
 |focus|Places user focus in the prompt.||
 |blur|Removes user focus from the prompt.||
