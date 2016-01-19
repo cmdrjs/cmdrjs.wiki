@@ -33,9 +33,11 @@ The `Shell` class has the following options.
 |echo|Specifies whether to capture executed commands in the shell output.|true|
 |promptPrefix|The default prompt prefix text.|'>'|
 |template|The shell HTML template. If you choose to modify the template, ensure that you have accounted for the proper elements and CSS classes such that the code can still find the proper element.|*see source code*|
-|historyProvider|The history provider.|
-|autoCompleteProvider|The autocomplete provider.|
-|definitionProvider|The definition provider.|
+|theme|The shell theme.|'cmd'|
+|historyProvider|The history provider.|null (default)|
+|autoCompleteProvider|The autocomplete provider.|null (default)|
+|definitionProvider|The definition provider.|null (default)|
+|commandHandler|The command handler.|null (default)|
 
 ### Properties
 
@@ -50,6 +52,7 @@ The `Shell` class has the following properties.
 |historyProvider|Gets or sets the history provider.|
 |autoCompleteProvider|Gets or sets the autocomplete provider.|
 |definitionProvider|Gets or sets the definition provider.|
+|commandHandler|Gets or sets the command handler.|
 
 ### Methods
 
@@ -64,8 +67,12 @@ The `Shell` class has the following methods.
 |readLine|Used to collect user input on enter keypress. Only usable during command execution.|*callback*: A function that is called when the enter key is pressed and is passed the line of input.|
 |write|Writes a value to the shell output.|*value*: The string value to write.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
 |writeLine|Writes a value to the shell output and starts a new line.|*value*: The string value to write.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
-|writePad|Writes a value to the shell output with padding.|*value*: The string value to write.<br>*padding*: The string to use as padding.<br>*length*: The number of times to apply the padding string. Negative values will pad from the left.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
+|writePad|Writes a value to the shell output with padding.|*value*: The string value to write.<br>*length*: The number of times to apply the padding string. Negative values will pad from the left.<br>*char*: The character to use as padding.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
+|writeTable|Writes out a table provided an array.|*data*: An array of items to display in the table.<br>*columns*: An array of columns defined as strings in the following format: "key|padding length (* for no padding).|header" (e.g. "name|10|Name")<br>*showHeaders*: A value specifying whether to show column headers.<br>*cssClass*: Optional. The CSS class to apply to the value (e.g. `error`, `warning`, `success`). |
 |clear|Clears the shell output.||
 |focus|Places user focus in the prompt.||
 |blur|Removes user focus from the prompt.||
-|execute|Executes a command.|*command*: The string command to execute.|
+|on|Registers an event handler|*event*: The event name<br>*handler*: The event handler.|
+|off|Unregisters an event handler|*event*: The event name<br>*handler*: The event handler.|
+|execute|Executes a command.|*command*: The string command to execute.<br>*...args*: Optional. Arguments to pass to the command.|
+|cancel|Requests cancellation of the current command.||
