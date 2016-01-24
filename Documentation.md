@@ -6,3 +6,4 @@
 * HistoryProvider
 * AutocompleteProvider
 * CommandHandler
+* CommandParser
