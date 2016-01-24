@@ -1,9 +1,9 @@
 # Classes
 * [Shell](https://github.com/cmdrjs/cmdrjs/wiki/Shell-Class)
 * [OverlayShell](https://github.com/cmdrjs/cmdrjs/wiki/OverlayShell-Class)
-* DefinitionProvider
-* Definition
-* HistoryProvider
-* AutocompleteProvider
-* CommandHandler
-* CommandParser
+* [DefinitionProvider](https://github.com/cmdrjs/cmdrjs/wiki/DefinitionProvider-Class)
+* [Definition](https://github.com/cmdrjs/cmdrjs/wiki/Definition-Class)
+* [HistoryProvider](https://github.com/cmdrjs/cmdrjs/wiki/HistoryProvider-Class)
+* [AutocompleteProvider](https://github.com/cmdrjs/cmdrjs/wiki/AutocompleteProvider-Class)
+* [CommandHandler](https://github.com/cmdrjs/cmdrjs/wiki/CommandHandler-Class)
+* [CommandParser](https://github.com/cmdrjs/cmdrjs/wiki/CommandParser-Class)
